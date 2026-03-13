@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<!-- saved from url=(0423)https://temp.4d4f16c61d89ec64e760039c4ec50717.r2.cloudflarestorage.com/project/pr_rQb5bsgRlQ9q/tool_router_session/trs_xGjU2NnaNVXn/-86ZpBzew4LJ?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=e22d99e14b94fe5f16acc83614a762b5%2F20260313%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260313T210111Z&X-Amz-Expires=3600&X-Amz-Signature=1ea88cc7630b0502b54d94664592a23f356056695453f103910528996c9be106&X-Amz-SignedHeaders=host -->
+<html lang="ru" style="--tg-viewport-height: 100vh; --tg-viewport-stable-height: 100vh;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SUP Club Полазна</title>
+<script src="./index_files/telegram-web-app.js"></script>
+<link href="./index_files/css2" rel="stylesheet">
+<style>
+:root{--primary:#00D4FF;--primary-dark:#00a8cc;--secondary:#FFD700;--bg-dark:#0a0a1a;--bg-card:rgba(255,255,255,0.05);--text:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg-dark);color:var(--text);min-height:100vh;padding-bottom:90px}
+.bg-animation{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;background:radial-gradient(ellipse at 20% 20%, rgba(0,212,255,0.15) 0%, transparent 50%),radial-gradient(ellipse at 80% 80%, rgba(255,215,0,0.1) 0%, transparent 50%),linear-gradient(180deg, #0a0a1a 0%, #1a1a3a 100%)}
+.header{padding:20px;background:linear-gradient(180deg, rgba(10,10,26,0.95) 0%, transparent 100%);position:sticky;top:0;z-index:100;backdrop-filter:blur(10px)}
+.logo{font-size:24px;font-weight:800;background:linear-gradient(135deg, var(--primary), var(--secondary));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero{position:relative;height:400px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1526188717906-ab4a2f949f46?w=800') center/cover;filter:brightness(0.4)}
+.hero-content{position:relative;z-index:1;text-align:center;padding:20px}
+.hero h1{font-size:36px;font-weight:800;margin-bottom:10px}
+.hero p{font-size:18px;opacity:0.9;margin-bottom:20px}
+.hero-stats{display:flex;justify-content:center;gap:30px;margin-top:30px}
+.stat{text-align:center}
+.stat-num{font-size:28px;font-weight:800;color:var(--primary)}
+.stat-label{font-size:12px;opacity:0.7}
+.btn{display:inline-block;padding:16px 32px;border-radius:16px;font-size:16px;font-weight:600;cursor:pointer;border:none;transition:all 0.3s}
+.btn-primary{background:linear-gradient(135deg, var(--primary), var(--primary-dark));color:#0a0a1a;box-shadow:0 8px 30px rgba(0,212,255,0.3)}
+.btn:hover{transform:translateY(-3px)}
+.section{padding:30px 20px}
+.section-title{font-size:24px;font-weight:700;margin-bottom:20px}
+.card{background:var(--bg-card);border-radius:20px;padding:20px;margin-bottom:15px;border:1px solid rgba(255,255,255,0.1)}
+.sup-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.sup-card{background:var(--bg-card);border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,0.1);cursor:pointer}
+.sup-image{height:120px;background:linear-gradient(135deg, #1a1a3a, #2a2a4a);display:flex;align-items:center;justify-content:center;font-size:50px}
+.sup-info{padding:15px}
+.sup-name{font-weight:600;margin-bottom:5px}
+.sup-desc{font-size:12px;opacity:0.7;margin-bottom:10px}
+.sup-price{color:var(--primary);font-weight:700;font-size:18px}
+.services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.service-card{background:var(--bg-card);border-radius:20px;padding:25px 20px;text-align:center;border:1px solid rgba(255,255,255,0.1);cursor:pointer}
+.service-icon{font-size:40px;margin-bottom:15px}
+.service-name{font-weight:600}
+.service-desc{font-size:12px;opacity:0.7}
+.price-card{background:var(--bg-card);border-radius:20px;padding:20px;margin-bottom:15px}
+.price-title{font-weight:700;font-size:18px;margin-bottom:15px}
+.price-row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(255,255,255,0.1)}
+.price-value{font-weight:700;color:var(--primary)}
+.booking-form{background:var(--bg-card);border-radius:20px;padding:25px}
+.form-group{margin-bottom:20px}
+.form-label{display:block;margin-bottom:8px;font-weight:500;font-size:14px}
+.form-input,.form-select{width:100%;padding:16px;border-radius:12px;border:2px solid rgba(255,255,255,0.2);background:rgba(255,255,255,0.05);color:var(--text);font-size:16px}
+.calculator{background:linear-gradient(135deg, rgba(0,212,255,0.1), rgba(255,215,0,0.1));border-radius:20px;padding:25px;margin-bottom:20px;border:2px solid var(--primary)}
+.calc-result{text-align:center;margin-top:20px}
+.calc-price{font-size:42px;font-weight:800;color:var(--primary)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gallery-item{aspect-ratio:1;border-radius:12px;overflow:hidden}
+.gallery-item img{width:100%;height:100%;object-fit:cover}
+.contact-item{display:flex;align-items:center;padding:18px;background:var(--bg-card);border-radius:14px;margin-bottom:12px;border:1px solid rgba(255,255,255,0.1);cursor:pointer}
+.contact-icon{font-size:28px;margin-right:15px}
+.contact-label{font-size:12px;opacity:0.7}
+.contact-value{font-weight:600;font-size:16px}
+.faq-item{background:var(--bg-card);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-question{padding:18px;font-weight:600;cursor:pointer}
+.faq-answer{padding:0 18px 18px;opacity:0.8;display:none}
+.faq-item.active .faq-answer{display:block}
+.loyalty-card{background:linear-gradient(135deg, var(--secondary), #ffaa00);border-radius:24px;padding:30px;color:#0a0a1a;text-align:center}
+.loyalty-title{font-size:24px;font-weight:800;margin-bottom:15px}
+.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:rgba(10,10,26,0.95);backdrop-filter:blur(20px);display:flex;justify-content:space-around;padding:10px 0;border-top:1px solid rgba(255,255,255,0.1);z-index:1000}
+.nav-item{text-align:center;padding:8px 20px;cursor:pointer;opacity:0.5;transition:all 0.3s;border-radius:12px}
+.nav-item.active{opacity:1;background:rgba(0,212,255,0.1)}
+.nav-item .icon{font-size:24px;display:block;margin-bottom:4px}
+.nav-item .label{font-size:11px;font-weight:500}
+.page{display:none;animation:fadeIn 0.3s}
+.page.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.toast{position:fixed;top:20px;left:50%;transform:translateX(-50%) translateY(-100px);background:var(--primary);color:#0a0a1a;padding:16px 28px;border-radius:16px;font-weight:600;z-index:10000;transition:transform 0.3s}
+.toast.show{transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<div class="bg-animation"></div>
+<div class="toast" id="toast">✓ Успешно!</div>
+<div class="page active" id="page-home">
+<div class="hero"><div class="hero-bg"></div>
+<div class="hero-content">
+<h1>🏄 SUP CLUB POLAZNA</h1>
+<p>Аренда сап-бордов в Полазне и Перми</p>
+<p>Йога • Тренировки • Прогулки</p>
+<br><button class="btn btn-primary" onclick="showPage(&#39;booking&#39;)">🚀 Забронировать</button>
+<div class="hero-stats">
+<div class="stat"><div class="stat-num">2020</div><div class="stat-label">Год основания</div></div>
+<div class="stat"><div class="stat-num">5000+</div><div class="stat-label">Клиентов</div></div>
+<div class="stat"><div class="stat-num">4.9</div><div class="stat-label">Рейтинг</div></div>
+</div></div></div>
+<div class="section"><div class="section-title">🚣 Услуги</div>
+<div class="services-grid">
+<div class="service-card" onclick="showPage(&#39;catalog&#39;)"><div class="service-icon">🏄</div><div class="service-name">Аренда сапов</div><div class="service-desc">От 500 ₽/час</div></div>
+<div class="service-card" onclick="showPage(&#39;services&#39;)"><div class="service-icon">🧘</div><div class="service-name">Сап-йога</div><div class="service-desc">Гармония и баланс</div></div>
+<div class="service-card" onclick="showPage(&#39;services&#39;)"><div class="service-icon">🚣</div><div class="service-name">Прогулки</div><div class="service-desc">Живописные маршруты</div></div>
+<div class="service-card" onclick="showPage(&#39;gifts&#39;)"><div class="service-icon">🎁</div><div class="service-name">Подарочные</div><div class="service-desc">Сертификаты</div></div>
+</div></div>
+<div class="section"><div class="loyalty-card"><div class="loyalty-title">🎁 Система лояльности</div><p style="font-size:18px;margin-bottom:10px">Накопи баллы и получай скидки!</p><p>При 3-й аренде — <strong>скидка 20%</strong></p><p>При 5-й аренде — сап <strong>бесплатно</strong>!</p></div></div>
+<div class="section"><div class="section-title">📸 Галерея</div>
+<div class="gallery-grid">
+<div class="gallery-item"><img src="./index_files/photo-1526188717906-ab4a2f949f46"></div>
+<div class="gallery-item"><img src="./index_files/photo-1519904981063-b0cf448d479e"></div>
+<div class="gallery-item"><img src="./index_files/photo-1544551763-46a013bb70d5"></div>
+<div class="gallery-item"><img src="./index_files/photo-1502680390469-be75c86b636f"></div>
+<div class="gallery-item"><img src="./index_files/photo-1530870115553-691a766a88f8"></div>
+<div class="gallery-item"><img src="./index_files/photo-1559523178-3a1b6c3a8b4a"></div>
+</div></div>
+<div class="section"><div class="section-title">💬 Отзывы</div>
+<div class="card"><div style="font-weight:600;color:var(--primary)">Анна К.</div><div style="color:var(--secondary)">⭐⭐⭐⭐⭐</div><div style="opacity:0.8;margin-top:8px">"Отличный отдых! Всё очень понравилось."</div></div>
+<div class="card"><div style="font-weight:600;color:var(--primary)">Сергей П.</div><div style="color:var(--secondary)">⭐⭐⭐⭐⭐</div><div style="opacity:0.8;margin-top:8px">"Арендовали сапы - всё супер!"</div></div>
+</div></div>
+<div class="page" id="page-catalog">
+<div class="header"><div class="logo">🚣 Каталог сапов</div></div>
+<div class="section">
+<div class="sup-grid">
+<div class="sup-card" onclick="openSup(&#39;child&#39;)"><div class="sup-image">🧒</div><div class="sup-info"><div class="sup-name">Детский сап</div><div class="sup-desc">Для детей до 40 кг</div><div class="sup-price">400 ₽/час</div></div></div>
+<div class="sup-card" onclick="openSup(&#39;standard&#39;)"><div class="sup-image">🏄</div><div class="sup-info"><div class="sup-name">Стандарт</div><div class="sup-desc">До 100 кг</div><div class="sup-price">500 ₽/час</div></div></div>
+<div class="sup-card" onclick="openSup(&#39;family&#39;)"><div class="sup-image">👨‍👩‍👧</div><div class="sup-info"><div class="sup-name">Семейный 2+1</div><div class="sup-desc">До 220 кг</div><div class="sup-price">700 ₽/час</div></div></div>
+<div class="sup-card" onclick="openSup(&#39;racing&#39;)"><div class="sup-image">🏎️</div><div class="sup-info"><div class="sup-name">Гоночный</div><div class="sup-desc">Для опытных</div><div class="sup-price">600 ₽/час</div></div></div>
+<div class="sup-card" onclick="openSup(&#39;yoga&#39;)"><div class="sup-image">🧘</div><div class="sup-info"><div class="sup-name">Для йоги</div><div class="sup-desc">Широкий</div><div class="sup-price">550 ₽/час</div></div></div>
+<div class="sup-card" onclick="openSup(&#39;fishing&#39;)"><div class="sup-image">🎣</div><div class="sup-info"><div class="sup-name">Для рыбалки</div><div class="sup-desc">С креплением</div><div class="sup-price">600 ₽/час</div></div></div>
+</div></div></div>
+<div class="page" id="page-services">
+<div class="header"><div class="logo">💰 Услуги и цены</div></div>
+<div class="section">
+<div class="price-card"><div class="price-title">🏄 Аренда (надутый)</div>
+<div class="price-row"><span>1 час</span><span class="price-value">500 ₽</span></div>
+<div class="price-row"><span>2 часа</span><span class="price-value">900 ₽</span></div>
+<div class="price-row"><span>3 часа</span><span class="price-value">1100 ₽</span></div>
+<div class="price-row"><span>5 часов</span><span class="price-value">1500 ₽</span></div>
+</div>
+<div class="price-card"><div class="price-title">🎒 Аренда (сдутый)</div>
+<div class="price-row"><span>2 часа</span><span class="price-value">700 ₽</span></div>
+<div class="price-row"><span>5 часов</span><span class="price-value">900 ₽</span></div>
+<div class="price-row"><span>24 часа</span><span class="price-value">1400 ₽</span></div>
+</div>
+<div class="price-card"><div class="price-title">🧘 Сап-йога</div><div class="price-value">1500 ₽/занятие</div></div>
+<div class="price-card"><div class="price-title">🚣 Инструктор</div><div class="price-value">+500 ₽/час</div></div>
+<div class="price-card"><div class="price-title">🚚 Доставка</div>
+<div class="price-row"><span>По Полазне</span><span class="price-value">Бесплатно</span></div>
+<div class="price-row"><span>До Перми</span><span class="price-value">300 ₽</span></div>
+</div>
+<button class="btn btn-primary" style="width:100%;margin-top:10px" onclick="showPage(&#39;booking&#39;)">📅 Забронировать</button>
+</div></div>
+<div class="page" id="page-booking">
+<div class="header"><div class="logo">📅 Бронирование</div></div>
+<div class="section">
+<div class="calculator"><div style="text-align:center;margin-bottom:20px;font-size:20px;font-weight:700">🧮 Калькулятор</div>
+<div class="form-group"><label class="form-label">Тип</label><select class="form-select" id="calc-type" onchange="calc()"><option value="500">Надутый</option><option value="700">Сдутый</option></select></div>
+<div class="form-group"><label class="form-label">Часы</label><select class="form-select" id="calc-hours" onchange="calc()"><option value="1">1 час</option><option value="2">2 часа</option><option value="3">3 часа</option><option value="4">4 часа</option><option value="5">5 часов</option></select></div>
+<div class="form-group"><label class="form-label"><input type="checkbox" id="calc-inst" onchange="calc()"> + Инструктор</label></div>
+<div class="form-group"><label class="form-label"><input type="checkbox" id="calc-del" onchange="calc()"> + Доставка</label></div>
+<div class="calc-result"><div style="opacity:0.7">Итого:</div><div class="calc-price" id="calc-total">2500 ₽</div></div></div>
+<div class="booking-form">
+<div class="form-group"><label class="form-label">Сап</label><select class="form-select" id="booking-sup"><option>Стандарт (500 ₽)</option><option>Детский (400 ₽)</option><option>Семейный (700 ₽)</option><option>Гоночный (600 ₽)</option><option>Для йоги (550 ₽)</option></select></div>
+<div class="form-group"><label class="form-label">Дата</label><input type="date" class="form-input" id="booking-date" min="2026-03-13"></div>
+<div class="form-group"><label class="form-label">Время</label><select class="form-select" id="booking-time"><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option></select></div>
+<div class="form-group"><label class="form-label">Имя *</label><input type="text" class="form-input" id="booking-name" placeholder="Иван"></div>
+<div class="form-group"><label class="form-label">Телефон *</label><input type="tel" class="form-input" id="booking-phone" placeholder="+7 999 123-45-67"></div>
+<button class="btn btn-primary" style="width:100%" onclick="submit()">✉️ Отправить заявку</button>
+</div></div></div>
+<div class="page" id="page-about">
+<div class="header"><div class="logo">ℹ️ О нас</div></div>
+<div class="section">
+<div class="card"><p>«Всем привет! Команда SUP CLUB POLAZNA на связи!</p><br><p>Мы продвигаем SUP-бординг в Полазне и открываем красоту природы Пермского края.</p><br><p>Наша цель — привлечь внимание к здоровью, быть активными, не терять связь с природой.»</p></div>
+<div class="section-title">Почему выбирают нас?</div>
+<div class="card">⭐ <strong>Опыт</strong> — с 2020 года</div>
+<div class="card">🏄 <strong>SUP найдётся каждому</strong> — от детских до семейных</div>
+<div class="card">🧘 <strong>Йога и тренировки</strong> на сапах</div>
+<div class="card">📍 <strong>Лучшие локации</strong> в Полазне</div>
+<div class="card">🚚 <strong>Доставка</strong> по Полазне и Перми</div>
+</div></div>
+<div class="page" id="page-gallery">
+<div class="header"><div class="logo">📸 Галерея</div></div>
+<div class="section">
+<div class="gallery-grid" style="grid-template-columns:repeat(2,1fr);gap:10px">
+<div class="gallery-item"><img src="./index_files/photo-1526188717906-ab4a2f949f46(1)"></div>
+<div class="gallery-item"><img src="./index_files/photo-1519904981063-b0cf448d479e(1)"></div>
+<div class="gallery-item"><img src="./index_files/photo-1544551763-46a013bb70d5(1)"></div>
+<div class="gallery-item"><img src="./index_files/photo-1502680390469-be75c86b636f(1)"></div>
+<div class="gallery-item"><img src="./index_files/photo-1530870115553-691a766a88f8(1)"></div>
+<div class="gallery-item"><img src="./index_files/photo-1559523178-3a1b6c3a8b4a(1)"></div>
+</div></div></div>
+<div class="page" id="page-faq">
+<div class="header"><div class="logo">❓ FAQ</div></div>
+<div class="section">
+<div class="faq-item" onclick="this.classList.toggle(&#39;active&#39;)"><div class="faq-question">Что взять с собой?</div><div class="faq-answer">Купальник, полотенце, солнцезащитный крем. Всё остальное предоставляем мы!</div></div>
+<div class="faq-item" onclick="this.classList.toggle(&#39;active&#39;)"><div class="faq-question">Нужно ли уметь плавать?</div><div class="faq-answer">Да, базовые навыки плавания обязательны. Сап устойчивый и безопасный!</div></div>
+<div class="faq-item" onclick="this.classList.toggle(&#39;active&#39;)"><div class="faq-question">Можно ли с детьми?</div><div class="faq-answer">Да! Есть детские сапы от 6 лет и семейные 2+1.</div></div>
+<div class="faq-item" onclick="this.classList.toggle(&#39;active&#39;)"><div class="faq-question">Как забронировать?</div><div class="faq-answer">Выберите дату в приложении, оставьте заявку. Мы свяжемся с вами!</div></div>
+</div></div>
+<div class="page" id="page-contacts">
+<div class="header"><div class="logo">📞 Контакты</div></div>
+<div class="section">
+<div class="contact-item"><span class="contact-icon">📱</span><div><div class="contact-label">Телефон</div><div class="contact-value">+7 (XXX) XXX-XX-XX</div></div></div>
+<div class="contact-item"><span class="contact-icon">💬</span><div><div class="contact-label">WhatsApp</div><div class="contact-value">Написать нам</div></div></div>
+<div class="contact-item"><span class="contact-icon">📷</span><div><div class="contact-label">Instagram</div><div class="contact-value">@sup_club_polazna</div></div></div>
+<div class="contact-item"><span class="contact-icon">📍</span><div><div class="contact-label">Адрес</div><div class="contact-value">Полазна, Пермский край</div></div></div>
+<div class="card" style="margin-top:20px"><p>📅 Ежедневно: 09:00 - 20:00</p></div>
+</div></div>
+<div class="page" id="page-gifts">
+<div class="header"><div class="logo">🎁 Подарочные сертификаты</div></div>
+<div class="section">
+<div class="sup-grid">
+<div class="sup-card"><div class="sup-image">🎫</div><div class="sup-info"><div class="sup-name">1 час</div><div class="sup-price">1200 ₽</div></div></div>
+<div class="sup-card"><div class="sup-image">🎟️</div><div class="sup-info"><div class="sup-name">2 часа</div><div class="sup-price">2000 ₽</div></div></div>
+<div class="sup-card"><div class="sup-image">🎪</div><div class="sup-info"><div class="sup-name">5 часов</div><div class="sup-price">3500 ₽</div></div></div>
+<div class="sup-card"><div class="sup-image">🏆</div><div class="sup-info"><div class="sup-name">Полный день</div><div class="sup-price">5000 ₽</div></div></div>
+</div>
+</div></div>
+<div class="bottom-nav">
+<div class="nav-item active" onclick="showPage(&#39;home&#39;)"><span class="icon">🏠</span><span class="label">Главная</span></div>
+<div class="nav-item" onclick="showPage(&#39;catalog&#39;)"><span class="icon">🚣</span><span class="label">Сапы</span></div>
+<div class="nav-item" onclick="showPage(&#39;booking&#39;)"><span class="icon">📅</span><span class="label">Бронировать</span></div>
+<div class="nav-item" onclick="showPage(&#39;contacts&#39;)"><span class="icon">📞</span><span class="label">Контакты</span></div>
+</div>
+<script>
+Telegram.WebApp.ready();
+document.getElementById('booking-date').min = new Date().toISOString().split('T')[0];
+const supData = {child:{name:'Детский',price:400},standard:{name:'Стандарт',price:500},family:{name:'Семейный',price:700},racing:{name:'Гоночный',price:600},yoga:{name:'Для йоги',price:550},fishing:{name:'Для рыбалки',price:600}};
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById('page-'+id).classList.add('active');document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));event.target.closest('.nav-item')?.classList.add('active');window.scrollTo(0,0)}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3000)}
+function calc(){let p=parseInt(document.getElementById('calc-type').value);p*=parseInt(document.getElementById('calc-hours').value);if(document.getElementById('calc-inst').checked)p+=500;if(document.getElementById('calc-del').checked)p+=300;document.getElementById('calc-total').textContent=p+' ₽'}
+function openSup(id){const s=supData[id];showToast(s.name+' - '+s.price+' ₽/час');showPage('booking')}
+function submit(){const n=document.getElementById('booking-name').value;const p=document.getElementById('booking-phone').value;const d=document.getElementById('booking-date').value;if(!n||!p||!d){showToast('Заполните обязательные поля');return}Telegram.WebApp.sendData('Заявка: '+n+', '+p+', '+d);showToast('Заявка отправлена!');document.getElementById('booking-name').value='';document.getElementById('booking-phone').value=''}
+Telegram.WebApp.expand();calc();
+</script>
+
+</body></html>
